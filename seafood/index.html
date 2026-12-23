@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FMCG Fish &amp; Kenyan Seafood Export | AM International Group</title>
+  <meta name="description" content="Kenyan fish and seafood export from Mombasa — wild-caught from Lamu, Kismayo and Bajuni Island. Fresh, chilled, frozen or dried. Export by the ton with 50/50 or 30/70 payment terms.">
+  <link rel="canonical" href="https://fmcg.am-internationalgroup.com/seafood">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM FMCG &amp; Commodities">
+  <meta property="og:title" content="FMCG Fish &amp; Kenyan Seafood Export | AM International Group">
+  <meta property="og:description" content="Wild-caught Kenyan fish and seafood exported from Mombasa — fresh, chilled, frozen or dried. Export by the ton.">
+  <meta property="og:url" content="https://fmcg.am-internationalgroup.com/seafood">
+  <meta property="og:image" content="https://fmcg.am-internationalgroup.com/fmcg-logo.webp">
+  <meta property="og:image:alt" content="AM FMCG &amp; Commodities logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FMCG Fish &amp; Kenyan Seafood Export | AM International Group">
+  <meta name="twitter:description" content="Wild-caught Kenyan fish and seafood exported from Mombasa — fresh, chilled, frozen or dried.">
+  <meta name="twitter:image" content="https://fmcg.am-internationalgroup.com/fmcg-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/fmcg-logo.webp">
+  <link rel="apple-touch-icon" href="/fmcg-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* Sourcing locations mini-grid */
+    .sourcing-locations {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .sourcing-locations li {
+      background: var(--graphite);
+      padding: 1.4rem 1.3rem;
+    }
+    .loc-name {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      color: var(--silver-light);
+      margin-bottom: 0.4rem;
+      line-height: 1.1;
+    }
+    .sourcing-locations p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* Flip grid for alternating sections */
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Packaging list */
+    .packaging-list {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.6rem;
+    }
+    .packaging-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .packaging-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .packaging-list strong {
+      color: var(--silver-light);
+      font-weight: 500;
+    }
+
+    /* Payment terms callout */
+    .payment-terms {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .payment-terms > p { margin: 0; }
+    .payment-terms > p strong { color: var(--silver-light); font-weight: 500; }
+    .payment-terms .terms-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.2rem;
+    }
+    .payment-terms .terms-option {
+      padding: 1rem 1.2rem;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--line);
+    }
+    .payment-terms .terms-label {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-bottom: 0.35rem;
+      display: block;
+    }
+    .payment-terms .terms-value {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--silver-light);
+      line-height: 1.1;
+    }
+    .payment-terms .terms-note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+    }
+
+    /* Feature — diving highlight list */
+    .dive-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.7rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .dive-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .dive-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+
+    /* Sustainability list */
+    .sustain-list {
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.6rem;
+    }
+    .sustain-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .sustain-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .sustain-list strong { color: var(--silver-light); font-weight: 500; }
+
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+    }
+    @media (max-width: 720px) {
+      .sourcing-locations { grid-template-columns: 1fr; }
+      .payment-terms .terms-grid { grid-template-columns: 1fr; }
+      .dive-list { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1587391028604-b370121a40f6?q=80&w=1170&auto=format&fit=crop"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Kenyan Fish & Seafood Export",
+    "serviceType": "Seafood Export",
+    "url": "https://fmcg.am-internationalgroup.com/seafood",
+    "description": "Wild-caught Kenyan fish and seafood exported from Mombasa — fresh, chilled, frozen or dried. Export by the ton with 50/50 or 30/70 payment terms.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM FMCG & Commodities",
+      "url": "https://fmcg.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": [
+      { "@type": "Country", "name": "Kenya" },
+      { "@type": "Country", "name": "Somalia" }
+    ],
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "eligibleRegion": "Worldwide"
+    }
+  }
+  </script>
+</head>
+<body class="has-hero fmcg-page seafood-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM FMCG & Commodities — home">
+        <img class="brand-mark" src="/fmcg-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM FMCG</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">FMCG Home</a></li>
+          <li><a class="nav-link is-active" href="/seafood" aria-current="page">Seafood</a></li>
+          <li><a class="nav-link" href="/#products">All Products</a></li>
+          <li><a class="nav-link" href="/#process">Process</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Export Enquiry</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1587391028604-b370121a40f6?q=80&w=1170&auto=format&fit=crop"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM FMCG &amp; Commodities &middot; Kenyan Seafood</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Kenyan FMCG Fish</span>
+            <span class="line line-accent">&amp; Seafood Export</span>
+            <span class="line">from Mombasa</span>
+          </h1>
+          <p class="hero-lead">Wild-caught fish and seafood from Lamu, Kismayo and Bajuni Island &mdash; fresh, chilled, frozen or dried. Export by the ton, shipped worldwide from our Mombasa hub.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Export Enquiry</a>
+            <a class="btn btn-outline" href="#sourcing">How We Source</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/fmcg-logo.webp" width="720" height="851" alt="AM FMCG & Commodities logo">
+          </div>
+          <figcaption>Wild-Caught &middot; Export Fresh</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#sourcing" aria-label="Scroll to Sourcing">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Lamu</span><span>Kismayo</span><span>Bajuni Island</span><span>Fish</span><span>Lobsters</span><span>Sea Cucumber</span><span>Octopus</span><span>Prawns</span><span>Tuna</span><span>Kingfish</span><span>Snapper</span><span>Fresh</span><span>Chilled</span><span>Frozen</span><span>Dried</span>
+        <span>Lamu</span><span>Kismayo</span><span>Bajuni Island</span><span>Fish</span><span>Lobsters</span><span>Sea Cucumber</span><span>Octopus</span><span>Prawns</span><span>Tuna</span><span>Kingfish</span><span>Snapper</span><span>Fresh</span><span>Chilled</span><span>Frozen</span><span>Dried</span>
+      </div>
+    </div>
+
+    <!-- ============ SOURCING ============ -->
+    <section class="section about" id="sourcing" aria-labelledby="sourcing-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1622713486130-aa0177e64542?q=80&w=2129&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Kenyan fishermen bringing in a fresh catch">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Sourcing</span>
+            <span class="plate-number">03</span>
+            <span class="plate-label">Lamu &middot; Kismayo &middot; Bajuni</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> Where We Source</p>
+          <h2 id="sourcing-title" class="section-title">From the shores of <em>Lamu, Kismayo</em> and <em>Bajuni Island</em>.</h2>
+          <p class="lead">We work directly with fishermen along Kenya's coast &mdash; three of the richest, most traditional fishing grounds in East Africa.</p>
+          <p>No middlemen, no agents. Our team is on the ground at each landing site, buying directly from the boats as they come in. That gives us control over quality from the very first moment &mdash; and it means the fishermen are paid fairly for what they bring back.</p>
+
+          <ul class="sourcing-locations" aria-label="Our three sourcing locations">
+            <li>
+              <span class="loc-name">Lamu</span>
+              <p>Historic Swahili island on Kenya's north coast &mdash; centuries of fishing tradition and rich waters.</p>
+            </li>
+            <li>
+              <span class="loc-name">Kismayo</span>
+              <p>Southern Somali port city &mdash; experienced fishermen working some of the most productive grounds in the region.</p>
+            </li>
+            <li>
+              <span class="loc-name">Bajuni Island</span>
+              <p>Remote Bajuni archipelago &mdash; pristine reefs and untouched fisheries, protected by their isolation.</p>
+            </li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the seafood team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WILD-CAUGHT ============ -->
+    <section class="section divisions" id="wild-caught" aria-labelledby="wild-title">
+      <div class="container about-grid about-grid--flip">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1566827207432-a485a6c1e723?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Wild-caught fish in their natural habitat">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Wild-caught</span>
+            <span class="plate-number">100%</span>
+            <span class="plate-label">Not farmed</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> Wild-Caught</p>
+          <h2 id="wild-title" class="section-title">Caught in the wild. <em>Not farmed.</em></h2>
+          <p class="lead">All fish we export are natural fish, caught in nature &mdash; not raised in tanks or cages.</p>
+          <p>Every fish we export is wild-caught in the Indian Ocean by local fishermen using traditional methods. There is no farming, no artificial feed, no antibiotics, no hormones &mdash; nothing added. What you get is the fish as it exists in the ocean: natural flavour, natural texture, natural nutrition.</p>
+          <p>Wild-caught matters. It is why chefs prefer it, why distributors ask for it by name, and why customers come back. It is also the way the region has fished for centuries &mdash; and we are not about to change that.</p>
+
+          <ul class="pillars" aria-label="Wild-caught credentials">
+            <li>No farming</li>
+            <li>No feed</li>
+            <li>No antibiotics</li>
+            <li>No hormones</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SUSTAINABLE ============ -->
+    <section class="section about" id="sustainable" aria-labelledby="sustain-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1576330383200-2bf325cfec52?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="The pristine coastal environment where our fish are caught">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Environment</span>
+            <span class="plate-number">0%</span>
+            <span class="plate-label">Harm done</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Sustainability</p>
+          <h2 id="sustain-title" class="section-title">No harm done to the <em>environment</em>.</h2>
+          <p class="lead">How we fish matters as much as what we catch. Our fishing methods are low-impact, traditional, and built to last for generations.</p>
+          <p>We do not use large industrial trawlers. We do not bottom-trawl, which destroys the seabed. We do not use longlines that catch turtles, dolphins or birds. Our fishermen use small boats, handlines, and selective nets &mdash; catching only what they need and releasing everything else alive.</p>
+
+          <ul class="sustain-list">
+            <li><strong>No bottom-trawling</strong> &mdash; the seabed is left undisturbed, and the reefs stay healthy</li>
+            <li><strong>No industrial fishing</strong> &mdash; artisanal boats, small-scale, low bycatch</li>
+            <li><strong>Selective gear</strong> &mdash; handlines and selective nets, releasing anything not being targeted alive</li>
+            <li><strong>No longlines</strong> &mdash; zero harm to turtles, dolphins, and seabirds</li>
+            <li><strong>Local fishermen</strong> &mdash; the people who live on the coast are the ones who depend on it staying healthy</li>
+            <li><strong>Fishery stays healthy</strong> &mdash; catch is controlled so stocks keep reproducing season after season</li>
+          </ul>
+
+          <p style="margin-top: 1.5rem;">Because our fishermen live on the coast and depend on the fishery for their own future, they have every reason to protect it &mdash; and they do.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DIVING ============ -->
+    <section class="section divisions" id="diving" aria-labelledby="diving-title">
+      <div class="container about-grid about-grid--flip">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1526139506140-315ac793b9cf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Diving equipment used to find lobsters and exotic fish">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Diving</span>
+            <span class="plate-number">Reef</span>
+            <span class="plate-label">Lobsters &amp; exotics</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Diving</p>
+          <h2 id="diving-title" class="section-title">Diving for <em>lobsters</em> and <em>exotic fish</em>.</h2>
+          <p class="lead">Some of the most valuable catches in the Indian Ocean cannot be taken from a boat. They are found on the reef &mdash; and they are found by divers.</p>
+          <p>Our divers use traditional diving kits &mdash; fins, mask, snorkel, and shallow freediving &mdash; to work the reefs along the Kenyan and Somali coast. They know which reef holds which species, and they know how to take them without damaging the reef itself. No explosives, no chemicals, no damaging techniques.</p>
+
+          <p>What our divers bring back:</p>
+
+          <ul class="dive-list">
+            <li><strong>Lobsters</strong> &mdash; spiny and slipper lobsters, hand-caught from the reef</li>
+            <li><strong>Sea cucumber</strong> &mdash; highly prized across Asia, hand-collected</li>
+            <li><strong>Octopus</strong> &mdash; reef octopus, caught by hand or with traditional traps</li>
+            <li><strong>Exotic reef fish</strong> &mdash; grouper, snapper, emperor, parrotfish</li>
+            <li><strong>Prawns</strong> &mdash; from shallow seagrass and reef flats</li>
+            <li><strong>Shellfish</strong> &mdash; clams, oysters, and other reef shellfish</li>
+          </ul>
+
+          <p style="margin-top: 1.5rem;">The diving kit is simple, low-impact, and effective. Nothing is dragged, nothing is blasted, nothing is damaged. Just an experienced diver, a mask, and a reef full of lobsters and exotic fish.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPORT PROCESS ============ -->
+    <section class="section about" id="process" aria-labelledby="process-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1685853996091-f9b4fe630374?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Bulk fish ready for export">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Export</span>
+            <span class="plate-number">Tons</span>
+            <span class="plate-label">Shore to door</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Export &amp; Freshness</p>
+          <h2 id="process-title" class="section-title">Tons of fish. <em>Shore to door</em> &mdash; fresh.</h2>
+          <p class="lead">We export fish and seafood by the ton. From the moment a fish is landed to the moment it arrives at your door, it stays fresh &mdash; and it stays tracked.</p>
+          <p>Getting seafood from the Kenyan coast to a buyer overseas is a race against time. We have built our whole export process around winning that race. Every minute counts, every temperature matters, and every step is documented and tracked.</p>
+
+          <p><strong style="color: var(--silver-light); font-weight: 500;">How the export works:</strong></p>
+
+          <ul class="packaging-list">
+            <li><strong>Fresh</strong> &mdash; iced immediately on the boat, then air-freighted within 24 hours of landing</li>
+            <li><strong>Chilled</strong> &mdash; maintained at 0&ndash;4&deg;C through the chain, then air-freighted</li>
+            <li><strong>Frozen</strong> &mdash; blast-frozen at &minus;40&deg;C, stored at &minus;18&deg;C, shipped by sea or air</li>
+            <li><strong>Dried</strong> &mdash; sun-dried or air-dried, vacuum-packed for long shelf life</li>
+          </ul>
+
+          <p style="margin-top: 1.5rem;">From landing to delivery, every shipment is tracked. You know where your fish is at every stage &mdash; and you receive updates when it moves. We do not disappear into a black box. You always know exactly where your cargo is and when it will arrive.</p>
+
+          <div class="payment-terms">
+            <p><strong>Payment terms:</strong> Our standard terms are simple. Half upfront, half on arrival. For certain orders, <strong>30/70</strong> works too &mdash; 30% upfront, 70% on arrival. Get in touch to discuss terms for your specific requirement.</p>
+            <div class="terms-grid">
+              <div class="terms-option">
+                <span class="terms-label">Standard</span>
+                <span class="terms-value">50 / 50</span>
+                <p class="terms-note">50% upfront, 50% on arrival</p>
+              </div>
+              <div class="terms-option">
+                <span class="terms-label">Select orders</span>
+                <span class="terms-value">30 / 70</span>
+                <p class="terms-note">30% upfront, 70% on arrival</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORLDWIDE ============ -->
+    <section class="section divisions" id="worldwide" aria-labelledby="worldwide-title">
+      <div class="container about-grid about-grid--flip">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1779517935471-6d3ec8754734?q=80&w=722&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Warehouse workers in Europe receiving a new batch of fish">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Worldwide</span>
+            <span class="plate-number">24/7</span>
+            <span class="plate-label">Any time, any place</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> Worldwide Delivery</p>
+          <h2 id="worldwide-title" class="section-title">Ship anywhere. <em>Any time. Any place.</em></h2>
+          <p class="lead">We ship Kenyan seafood anywhere in the world. From our shores to your warehouse &mdash; fresh, tracked, and on time.</p>
+          <p>Whether you are in Europe, Asia, the Middle East, North America or anywhere else, we get your fish there. The warehouse workers in this photo are receiving a new batch of our fish in a European country &mdash; one of many such deliveries we make every month.</p>
+          <p>We work with established air freight and sea freight partners who know how to handle frozen and chilled seafood. We coordinate the entire journey &mdash; from the Mombasa hub, through the port or airport, across borders, into your warehouse. And we keep you updated at every stage.</p>
+
+          <ul class="pillars" aria-label="Worldwide capability">
+            <li>Anywhere</li>
+            <li>Anytime</li>
+            <li>Any place</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to import Kenyan seafood?</h2>
+          <p>Tell us the product, quantity, packaging and destination &mdash; we will come back with availability, pricing and shipping from Mombasa.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Export Enquiry</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> Export Enquiry</p>
+          <h2 id="contact-title" class="section-title">Let's Talk Seafood Export.</h2>
+          <p class="lead">Send us the product, quantity, packaging and destination &mdash; and we will come back with availability, pricing and a plan for getting your order from Mombasa to your door.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Product</dt>
+              <dd>Select the relevant seafood type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM FMCG Seafood Website">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Product / Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Fish — Fresh">Fish — Fresh</option>
+                  <option value="Fish — Chilled">Fish — Chilled</option>
+                  <option value="Fish — Frozen">Fish — Frozen</option>
+                  <option value="Fish — Dried">Fish — Dried</option>
+                  <option value="Lobsters">Lobsters</option>
+                  <option value="Sea Cucumber">Sea Cucumber</option>
+                  <option value="Octopus">Octopus</option>
+                  <option value="Prawns">Prawns</option>
+                  <option value="Mixed Seafood">Mixed Seafood</option>
+                  <option value="General Seafood Enquiry">General Seafood Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Enquiry Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us the product, quantity, packaging and destination" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM FMCG &amp; Commodities seafood team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM FMCG & Commodities — home">
+            <img class="brand-mark" src="/fmcg-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM FMCG</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM FMCG &amp; Commodities exports Kenyan tea, seafood, fresh produce, grains and nuts &mdash; directly from farmers and fishermen, shipped by the ton from our Mombasa hub. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Seafood</h3>
+          <ul>
+            <li><a href="#sourcing">Sourcing</a></li>
+            <li><a href="#wild-caught">Wild-Caught</a></li>
+            <li><a href="#sustainable">Sustainability</a></li>
+            <li><a href="#diving">Diving</a></li>
+            <li><a href="#process">Export &amp; Freshness</a></li>
+            <li><a href="#worldwide">Worldwide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">FMCG Products</h3>
+          <ul>
+            <li><a href="/">FMCG Home</a></li>
+            <li><a href="/#products">All Products</a></li>
+            <li><a href="/seafood">Seafood</a></li>
+            <li><a href="/#process">Our Process</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2025</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
