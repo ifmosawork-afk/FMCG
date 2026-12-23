@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kenya Fresh Produce Export | Fruits, Vegetables &amp; Herbs | AM International Group</title>
+  <meta name="description" content="Fresh Kenyan produce export — avocados, mangoes, French beans, snow peas, herbs and more. Direct from Kenyan farmers, cold-chain export to supermarkets and fresh produce markets worldwide.">
+  <link rel="canonical" href="https://fmcg.am-internationalgroup.com/fresh-produce">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM FMCG &amp; Commodities">
+  <meta property="og:title" content="Kenya Fresh Produce Export | Fruits, Vegetables &amp; Herbs">
+  <meta property="og:description" content="Fresh Kenyan produce exported worldwide — avocados, mangoes, French beans, snow peas, herbs and more. Cold-chain from our farms to your business.">
+  <meta property="og:url" content="https://fmcg.am-internationalgroup.com/fresh-produce">
+  <meta property="og:image" content="https://fmcg.am-internationalgroup.com/fmcg-logo.webp">
+  <meta property="og:image:alt" content="AM FMCG &amp; Commodities logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kenya Fresh Produce Export | Fruits, Vegetables &amp; Herbs">
+  <meta name="twitter:description" content="Fresh Kenyan produce exported worldwide — cold-chain from our farms to your business.">
+  <meta name="twitter:image" content="https://fmcg.am-internationalgroup.com/fmcg-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/fmcg-logo.webp">
+  <link rel="apple-touch-icon" href="/fmcg-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* Flip grid for alternating sections */
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Produce categories grid — text blocks */
+    .produce-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .produce-category {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      transition: background-color 0.4s var(--ease);
+    }
+    .produce-category:hover { background: var(--graphite-2); }
+
+    .category-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .category-name {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      line-height: 1.1;
+      color: var(--silver-light);
+      margin: 0;
+    }
+    .category-count {
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    .produce-items {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.55rem 1.4rem;
+    }
+    .produce-items li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+    .produce-items li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.65em;
+      width: 5px;
+      height: 5px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+
+    /* Business types grid */
+    .business-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .business-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .business-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .business-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .business-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Freshness steps */
+    .freshness-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: fresh;
+    }
+    .freshness-list li {
+      position: relative;
+      padding: 1.4rem 1.6rem 1.4rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: fresh;
+      transition: background-color 0.4s var(--ease);
+    }
+    .freshness-list li:hover { background: var(--graphite-2); }
+    .freshness-list li::before {
+      content: counter(fresh, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.35rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .freshness-list strong {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin-bottom: 0.35rem;
+    }
+    .freshness-list span {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Regions pills */
+    .regions {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 1.8rem 0 0;
+      padding: 0;
+    }
+    .regions li {
+      background: var(--graphite);
+      padding: 1.4rem 1rem;
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      color: var(--silver-light);
+    }
+
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .business-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 720px) {
+      .produce-grid { grid-template-columns: 1fr; }
+      .produce-items { grid-template-columns: 1fr; }
+      .business-grid { grid-template-columns: 1fr; }
+      .regions { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1687199126330-556bb3c85b2f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Kenya Fresh Produce Export",
+    "serviceType": "Fresh Produce Export",
+    "url": "https://fmcg.am-internationalgroup.com/fresh-produce",
+    "description": "Fresh Kenyan produce export — fruits, vegetables, herbs and specialty crops. Direct from Kenyan farmers, cold-chain export to supermarkets and fresh produce markets worldwide.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM FMCG & Commodities",
+      "url": "https://fmcg.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": "Worldwide",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "eligibleRegion": "Worldwide"
+    }
+  }
+  </script>
+</head>
+<body class="has-hero fmcg-page produce-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM FMCG & Commodities — home">
+        <img class="brand-mark" src="/fmcg-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM FMCG</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">FMCG Home</a></li>
+          <li><a class="nav-link is-active" href="/fresh-produce" aria-current="page">Fresh Produce</a></li>
+          <li><a class="nav-link" href="/#products">All Products</a></li>
+          <li><a class="nav-link" href="/#process">Process</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Export Enquiry</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1687199126330-556bb3c85b2f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM FMCG &amp; Commodities &middot; Kenyan Fresh Produce</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Fresh Kenyan Produce.</span>
+            <span class="line line-accent">Fruits, Vegetables</span>
+            <span class="line">&amp; Herbs — Export Worldwide.</span>
+          </h1>
+          <p class="hero-lead">Working directly with farmers across Kenya, we supply every fruit, vegetable and herb the country produces &mdash; fresh, healthy, and cold-chained from our farms to your business.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Export Enquiry</a>
+            <a class="btn btn-outline" href="#produce">What We Supply</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/fmcg-logo.webp" width="720" height="851" alt="AM FMCG & Commodities logo">
+          </div>
+          <figcaption>Farm &middot; Fresh &middot; Delivered</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Avocado</span><span>Mango</span><span>Pineapple</span><span>French Beans</span><span>Snow Peas</span><span>Baby Corn</span><span>Chillies</span><span>Passion Fruit</span><span>Herbs</span><span>Macadamia</span><span>Citrus</span><span>Fresh</span><span>Cold Chain</span><span>Worldwide</span>
+        <span>Avocado</span><span>Mango</span><span>Pineapple</span><span>French Beans</span><span>Snow Peas</span><span>Baby Corn</span><span>Chillies</span><span>Passion Fruit</span><span>Herbs</span><span>Macadamia</span><span>Citrus</span><span>Fresh</span><span>Cold Chain</span><span>Worldwide</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Fresh Kenyan produce being prepared for export">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Direct</span>
+            <span class="plate-number">Farms</span>
+            <span class="plate-label">Across Kenya</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About Our Produce</p>
+          <h2 id="about-title" class="section-title">Working directly with farmers across <em>Kenya</em>.</h2>
+          <p class="lead">We work directly with farmers across Kenya &mdash; and because we do, we are able to supply every fruit, vegetable and herb the country produces.</p>
+          <p>From the avocado groves of the central highlands to the French bean farms of the Rift Valley, from the mango orchards of the coast to the herb greenhouses around Nairobi &mdash; we buy direct from the people who grow the produce. No middlemen, no brokers, no surprises.</p>
+          <p>That means fresher produce, better prices, and full traceability from the moment a crop is harvested to the moment it arrives at your door. Every box we ship can be traced back to the farm it came from.</p>
+
+          <ul class="pillars" aria-label="Produce credentials">
+            <li>Farm direct</li>
+            <li>Every crop</li>
+            <li>Cold chain</li>
+            <li>Worldwide</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the produce team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE SUPPLY ============ -->
+    <section class="section divisions" id="produce" aria-labelledby="produce-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">02</span> What We Supply</p>
+            <h2 id="produce-title" class="section-title">Everything that comes out of Kenya.</h2>
+          </div>
+          <p class="section-intro">Fruits, vegetables, herbs, nuts and specialty crops &mdash; if it grows in Kenya, we can source it, pack it, and export it to you.</p>
+        </header>
+
+        <ul class="produce-grid" data-reveal>
+
+          <li class="produce-category">
+            <div class="category-head">
+              <h3 class="category-name">Fruits</h3>
+              <span class="category-count">Export Grade</span>
+            </div>
+            <ul class="produce-items">
+              <li>Avocado (Hass, Fuerte)</li>
+              <li>Mango (Apple, Ngowe, Kent)</li>
+              <li>Pineapple (Smooth Cayenne)</li>
+              <li>Banana (Cavendish, Apple)</li>
+              <li>Passion Fruit (Purple, Yellow)</li>
+              <li>Papaya (Solo, Sunrise)</li>
+              <li>Citrus (Orange, Lime, Lemon)</li>
+              <li>Watermelon</li>
+              <li>Melon (Cantaloupe, Honeydew)</li>
+              <li>Strawberries</li>
+              <li>Grapes</li>
+              <li>Coconut</li>
+            </ul>
+          </li>
+
+          <li class="produce-category">
+            <div class="category-head">
+              <h3 class="category-name">Vegetables</h3>
+              <span class="category-count">Export Grade</span>
+            </div>
+            <ul class="produce-items">
+              <li>French Beans</li>
+              <li>Snow Peas</li>
+              <li>Baby Corn</li>
+              <li>Chillies (Birds Eye, Scotch Bonnet)</li>
+              <li>Capsicum (Red, Yellow, Green)</li>
+              <li>Okra</li>
+              <li>Onions (Red, White)</li>
+              <li>Tomatoes</li>
+              <li>Potatoes</li>
+              <li>Cabbage</li>
+              <li>Kale (Sukuma Wiki)</li>
+              <li>Spinach</li>
+              <li>Cucumber</li>
+              <li>Courgette</li>
+              <li>Aubergine</li>
+              <li>Carrots</li>
+              <li>Beetroot</li>
+              <li>Radish</li>
+              <li>Broccoli</li>
+              <li>Cauliflower</li>
+            </ul>
+          </li>
+
+          <li class="produce-category">
+            <div class="category-head">
+              <h3 class="category-name">Herbs &amp; Aromatics</h3>
+              <span class="category-count">Export Grade</span>
+            </div>
+            <ul class="produce-items">
+              <li>Basil</li>
+              <li>Coriander (Dhania)</li>
+              <li>Mint</li>
+              <li>Parsley</li>
+              <li>Rosemary</li>
+              <li>Thyme</li>
+              <li>Oregano</li>
+              <li>Dill</li>
+              <li>Spring Onions</li>
+              <li>Leeks</li>
+              <li>Celery</li>
+              <li>Lettuce</li>
+              <li>Ginger</li>
+              <li>Garlic</li>
+            </ul>
+          </li>
+
+          <li class="produce-category">
+            <div class="category-head">
+              <h3 class="category-name">Nuts &amp; Specialty</h3>
+              <span class="category-count">Export Grade</span>
+            </div>
+            <ul class="produce-items">
+              <li>Macadamia Nuts</li>
+              <li>Cashew Nuts</li>
+              <li>Groundnuts</li>
+              <li>Cassava</li>
+              <li>Sweet Potatoes</li>
+              <li>Yams</li>
+              <li>Arrowroot</li>
+              <li>Sesame Seeds</li>
+              <li>Vanilla</li>
+              <li>Chilli (Dried)</li>
+              <li>Coffee (Specialty)</li>
+              <li>Honey (Forest)</li>
+            </ul>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FARMS & FARMERS ============ -->
+    <section class="section about" id="farms" aria-labelledby="farms-title">
+      <div class="container about-grid about-grid--flip">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1626906722191-32650d012099?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Kenyan farmer walking through a crop of fresh vegetables">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Visit</span>
+            <span class="plate-number">Farms</span>
+            <span class="plate-label">We'll walk you through</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Farms &amp; Farmers</p>
+          <h2 id="farms-title" class="section-title">We support farming businesses. <em>We'll walk you through the farms.</em></h2>
+          <p class="lead">We do not just buy from farmers &mdash; we support them. And we are happy to walk you through the farms, so you can see exactly where your produce comes from.</p>
+          <p>Our farmers are partners, not suppliers. We work with them on quality, on growing practices, on harvest timing, and on getting the best price for their crop. When they do well, we do well &mdash; and the produce that reaches your business is better for it.</p>
+          <p>If you want to see the farms for yourself, we will make it happen. We will arrange a visit, walk you through the fields and greenhouses, introduce you to the farmers, and show you how the produce is grown, harvested, and packed. There is no better way to trust a supply chain than to see it with your own eyes.</p>
+
+          <ul class="pillars" aria-label="What we do with farmers">
+            <li>Direct buying</li>
+            <li>Fair prices</li>
+            <li>Quality support</li>
+            <li>Farm visits</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BUSINESS TYPES ============ -->
+    <section class="section divisions" id="business" aria-labelledby="business-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Who We Supply</p>
+          <h2 id="business-title" class="section-title">We support <em>all types of businesses</em>.</h2>
+          <p class="section-intro">Supermarkets, fresh produce markets, wholesalers, distributors, restaurants, hotels, caterers &mdash; whether you are in Asia, Europe, America or anywhere else, we are ready to give you fresh, healthy fruits and vegetables.</p>
+        </header>
+
+        <ul class="business-grid" data-reveal>
+
+          <li class="business-card">
+            <h3>Supermarkets</h3>
+            <p>Retail-ready packaging, consistent sizing, shelf-stable freshness, and reliable weekly supply. We supply major supermarket chains across multiple continents.</p>
+          </li>
+
+          <li class="business-card">
+            <h3>Fresh Produce Markets</h3>
+            <p>Bulk supply for wholesale markets, delivered fresh to your stall or your warehouse. Mixed pallets and consolidated shipments available.</p>
+          </li>
+
+          <li class="business-card">
+            <h3>Wholesalers &amp; Distributors</h3>
+            <p>Container loads, mixed containers, and regular schedules. We build a supply line around your volume and your season.</p>
+          </li>
+
+          <li class="business-card">
+            <h3>Restaurants &amp; Hotels</h3>
+            <p>Small-batch, high-quality, in-season produce &mdash; for kitchens that care about freshness and flavour. Weekly or biweekly deliveries.</p>
+          </li>
+
+          <li class="business-card">
+            <h3>Caterers &amp; Food Service</h3>
+            <p>Reliable supply for high-volume kitchens. We work with your menu cycle so you always have the produce you need.</p>
+          </li>
+
+          <li class="business-card">
+            <h3>New Businesses</h3>
+            <p>Starting a produce business? We will help you set up your first supply line &mdash; from your first pallet to your first container.</p>
+          </li>
+
+        </ul>
+
+        <ul class="regions" data-reveal>
+          <li>Asia</li>
+          <li>Europe</li>
+          <li>America</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FRESHNESS & EXPORT ============ -->
+    <section class="section about" id="freshness" aria-labelledby="freshness-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">05</span> Freshness &amp; Export</p>
+            <h2 id="freshness-title" class="section-title">Fresh from our farms <em>to your business</em>.</h2>
+          </div>
+          <p class="section-intro">We take freshness seriously. Every measure we take during export is designed to make sure the customer receives a fresh batch every single time &mdash; from our farms to your business.</p>
+        </header>
+
+        <div class="about-grid about-grid--flip">
+          <div class="about-media" data-reveal>
+            <div class="about-image">
+              <img src="https://images.unsplash.com/photo-1707278305499-b538f13ee8d1?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                   width="760" height="951" loading="lazy" decoding="async"
+                   alt="Fresh produce packed and ready for cold chain export">
+            </div>
+            <div class="about-plate" aria-hidden="true">
+              <span class="plate-label">Cold chain</span>
+              <span class="plate-number">100%</span>
+              <span class="plate-label">Farm to door</span>
+            </div>
+          </div>
+
+          <div class="about-copy" data-reveal>
+            <p class="eyebrow"><span class="eyebrow-index">06</span> Our Measures</p>
+            <h2 id="freshness-title-2" class="section-title">Every measure, at every stage.</h2>
+            <p class="lead">Getting fresh produce from Kenya to anywhere in the world is a race against time. We have built our whole export process around winning that race.</p>
+            <p>Here is exactly what we do, at every stage of the journey, to make sure your produce arrives fresh:</p>
+          </div>
+        </div>
+
+        <ol class="freshness-list" data-reveal style="margin-top: 2.5rem;">
+          <li>
+            <strong>Harvested at the right moment</strong>
+            <span>Crops are harvested at peak ripeness, at the right time of day, and packed within hours &mdash; not days.</span>
+          </li>
+          <li>
+            <strong>Immediate pre-cooling</strong>
+            <span>Within minutes of harvest, produce is pre-cooled to remove field heat &mdash; the single most important step in preserving freshness.</span>
+          </li>
+          <li>
+            <strong>Cold chain, unbroken</strong>
+            <span>From farm to packhouse to airport to your door, the cold chain is never broken. Every step is temperature-controlled and monitored.</span>
+          </li>
+          <li>
+            <strong>Temperature-controlled packaging</strong>
+            <span>Insulated packaging, gel packs, and controlled-atmosphere containers where required &mdash; keeping the produce stable all the way through.</span>
+          </li>
+          <li>
+            <strong>Quality checks and grading</strong>
+            <span>Every batch is checked and graded before packing &mdash; size, colour, firmness, blemish-free. Only export-grade produce leaves our packhouse.</span>
+          </li>
+          <li>
+            <strong>Phytosanitary certification</strong>
+            <span>All the documentation &mdash; phytosanitary certificates, certificates of origin, permits &mdash; is prepared and verified before departure.</span>
+          </li>
+          <li>
+            <strong>Fast, direct routing</strong>
+            <span>We ship direct from Mombasa and Nairobi, on the fastest routes to your destination &mdash; minimising time in transit and time on the shelf.</span>
+          </li>
+          <li>
+            <strong>Real-time tracking</strong>
+            <span>Every shipment is tracked from origin to destination. You know where your produce is, and when it will arrive, at every stage.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to import fresh Kenyan produce?</h2>
+          <p>Tell us the produce, the quantity, and the destination &mdash; we will come back with availability, pricing, and shipping from Mombasa.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Export Enquiry</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> Export Enquiry</p>
+          <h2 id="contact-title" class="section-title">Let's Talk Fresh Produce.</h2>
+          <p class="lead">Send us the produce, the quantity, the packaging, and the destination &mdash; and we will come back with availability, pricing, and a plan for getting your order from Mombasa to your door.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Produce</dt>
+              <dd>Select the relevant produce type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM FMCG Fresh Produce Website">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Produce / Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Fruits">Fruits</option>
+                  <option value="Vegetables">Vegetables</option>
+                  <option value="Herbs &amp; Aromatics">Herbs &amp; Aromatics</option>
+                  <option value="Nuts &amp; Specialty">Nuts &amp; Specialty</option>
+                  <option value="Avocado">Avocado</option>
+                  <option value="Mango">Mango</option>
+                  <option value="French Beans">French Beans</option>
+                  <option value="Snow Peas">Snow Peas</option>
+                  <option value="Mixed Produce">Mixed Produce</option>
+                  <option value="Farm Visit">Farm Visit</option>
+                  <option value="General Produce Enquiry">General Produce Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Enquiry Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us the produce, quantity, packaging and destination" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM FMCG &amp; Commodities produce team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM FMCG & Commodities — home">
+            <img class="brand-mark" src="/fmcg-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM FMCG</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM FMCG &amp; Commodities exports Kenyan tea, seafood, fresh produce, grains and nuts &mdash; directly from farmers and fishermen, shipped by the ton from our Mombasa hub. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Fresh Produce</h3>
+          <ul>
+            <li><a href="#about">About Our Produce</a></li>
+            <li><a href="#produce">What We Supply</a></li>
+            <li><a href="#farms">Farms &amp; Farmers</a></li>
+            <li><a href="#business">Who We Supply</a></li>
+            <li><a href="#freshness">Freshness &amp; Export</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">FMCG Products</h3>
+          <ul>
+            <li><a href="/">FMCG Home</a></li>
+            <li><a href="/#products">All Products</a></li>
+            <li><a href="/tea">Tea</a></li>
+            <li><a href="/seafood">Seafood</a></li>
+            <li><a href="/fresh-produce">Fresh Produce</a></li>
+            <li><a href="/#process">Our Process</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2025</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
