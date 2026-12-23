@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kenya CTC Tea Export | BP1, BD1, PF1 &amp; Custom Blends | AM International Group</title>
+  <meta name="description" content="Premium Kenya CTC tea export — BP1, BD1, PF1, PD1, D1 and custom blends. Direct from Kenyan farms, export by the ton or by the 100kg. Free samples available (buyer pays shipping).">
+  <link rel="canonical" href="https://fmcg.am-internationalgroup.com/tea">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM FMCG &amp; Commodities">
+  <meta property="og:title" content="Kenya CTC Tea Export | BP1, BD1, PF1 &amp; Custom Blends">
+  <meta property="og:description" content="Premium Kenya CTC tea — all grades, custom blends, free samples. Export by the ton or by the 100kg.">
+  <meta property="og:url" content="https://fmcg.am-internationalgroup.com/tea">
+  <meta property="og:image" content="https://fmcg.am-internationalgroup.com/fmcg-logo.webp">
+  <meta property="og:image:alt" content="AM FMCG &amp; Commodities logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kenya CTC Tea Export | BP1, BD1, PF1 &amp; Custom Blends">
+  <meta name="twitter:description" content="All grades of Kenya CTC tea, custom blends, free samples. Export by the ton or by the 100kg.">
+  <meta name="twitter:image" content="https://fmcg.am-internationalgroup.com/fmcg-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/fmcg-logo.webp">
+  <link rel="apple-touch-icon" href="/fmcg-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* Flip grid for alternating sections */
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Grades grid — text blocks */
+    .grades-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .grade {
+      padding: 1.6rem 1.5rem;
+      background: var(--graphite);
+      transition: background-color 0.4s var(--ease);
+    }
+    .grade:hover { background: var(--graphite-2); }
+
+    .grade-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    .grade-code {
+      font-family: var(--font-display);
+      font-size: 1.9rem;
+      line-height: 1;
+      color: transparent;
+      background: var(--silver-metal);
+      -webkit-background-clip: text;
+      background-clip: text;
+      letter-spacing: -0.01em;
+    }
+    .grade-size {
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+    .grade-name {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.7rem;
+      letter-spacing: 0.02em;
+    }
+    .grade p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin: 0 0 0.6rem;
+    }
+    .grade p:last-child { margin-bottom: 0; }
+    .grade strong {
+      color: var(--silver-light);
+      font-weight: 500;
+    }
+    .grade-taste {
+      font-size: 0.82rem;
+      color: var(--silver);
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--line);
+      margin-top: 0.6rem;
+    }
+
+    /* Blends list */
+    .blend-list {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.6rem;
+    }
+    .blend-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .blend-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .blend-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Samples highlight box */
+    .samples-box {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .samples-box > p { margin: 0 0 0.9rem; }
+    .samples-box > p:last-child { margin-bottom: 0; }
+    .samples-box strong { color: var(--silver-light); font-weight: 500; }
+    .courier-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin: 0.9rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .courier-list li {
+      padding: 0.5rem 1rem;
+      font-family: var(--font-body);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: var(--silver-metal);
+      color: #121214;
+      border-radius: 2px;
+    }
+
+    /* Custom orders — quantity badges */
+    .quantity-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 2rem 0 0;
+    }
+    .quantity-badge {
+      flex: 1 1 12rem;
+      padding: 1.5rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .quantity-badge:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .quantity-badge-label {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+    .quantity-badge-value {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      line-height: 1;
+      color: var(--silver-light);
+      margin-bottom: 0.5rem;
+    }
+    .quantity-badge p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Big pull quote */
+    .pull-quote {
+      max-width: 48rem;
+      margin: 2.5rem 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.4vw, 2rem);
+      font-style: italic;
+      line-height: 1.3;
+      color: var(--silver-light);
+    }
+    .pull-quote span {
+      display: block;
+      margin-top: 0.8rem;
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-style: normal;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+    }
+    @media (max-width: 720px) {
+      .grades-grid { grid-template-columns: 1fr; }
+      .quantity-badges { flex-direction: column; }
+      .quantity-badge { flex: none; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1620678263594-20aef53a6e02?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Kenya CTC Tea Export",
+    "serviceType": "Tea Export",
+    "url": "https://fmcg.am-internationalgroup.com/tea",
+    "description": "Premium Kenya CTC tea export — BP1, BD1, PF1, PD1, D1 and custom blends. Direct from Kenyan farms, export by the ton or by the 100kg. Free samples available.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM FMCG & Commodities",
+      "url": "https://fmcg.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": "Worldwide",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "eligibleRegion": "Worldwide"
+    }
+  }
+  </script>
+</head>
+<body class="has-hero fmcg-page tea-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM FMCG & Commodities — home">
+        <img class="brand-mark" src="/fmcg-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM FMCG</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">FMCG Home</a></li>
+          <li><a class="nav-link is-active" href="/tea" aria-current="page">Tea</a></li>
+          <li><a class="nav-link" href="/#products">All Products</a></li>
+          <li><a class="nav-link" href="/#process">Process</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Export Enquiry</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1620678263594-20aef53a6e02?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM FMCG &amp; Commodities &middot; Kenya CTC Tea</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Kenya CTC Tea.</span>
+            <span class="line line-accent">All Grades.</span>
+            <span class="line">Direct from Farms.</span>
+          </h1>
+          <p class="hero-lead">Premium Kenya CTC tea &mdash; BP1, BD1, PF1, PD1, D1 and every grade in between. Custom blends made in our own lab, free samples for buyers, and export by the ton or by the 100kg.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Export Enquiry</a>
+            <a class="btn btn-outline" href="#grades">See Grades</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/fmcg-logo.webp" width="720" height="851" alt="AM FMCG & Commodities logo">
+          </div>
+          <figcaption>CTC &middot; Blends &middot; Export</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>BP1</span><span>BD1</span><span>PF1</span><span>PD1</span><span>PD</span><span>FNGS</span><span>D1</span><span>BM</span><span>Custom Blends</span><span>Free Samples</span><span>Export by the Ton</span><span>Export by the 100kg</span>
+        <span>BP1</span><span>BD1</span><span>PF1</span><span>PD1</span><span>PD</span><span>FNGS</span><span>D1</span><span>BM</span><span>Custom Blends</span><span>Free Samples</span><span>Export by the Ton</span><span>Export by the 100kg</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="/images/tea-partners.webp"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Yasin in the tea warehouse with shipments ready to go">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Ready to ship</span>
+            <span class="plate-number">Tons</span>
+            <span class="plate-label">From Kenyan farms</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About Our Tea</p>
+          <h2 id="about-title" class="section-title">Kenya CTC tea, <em>direct from the farms</em>.</h2>
+          <p class="lead">We source premium Kenya CTC tea directly from farmers across the tea highlands &mdash; and ship it from our warehouse ready for export by the ton.</p>
+          <p>Every bag in our warehouse is traceable to a farm, a farmer, and a date. We buy directly from the growers &mdash; no middlemen, no brokers, no guessing what is in your shipment. What leaves our warehouse is exactly what we agreed with you.</p>
+          <p>The photo shows Yasin &mdash; one of the founders of AM International Group &mdash; in our tea warehouse, standing among shipments ready for export. Every one of those bags has been graded, tested, and approved before it leaves our hands.</p>
+
+          <ul class="pillars" aria-label="Tea credentials">
+            <li>Direct from farms</li>
+            <li>All CTC grades</li>
+            <li>Custom blends</li>
+            <li>Export ready</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the tea team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GRADES ============ -->
+    <section class="section divisions" id="grades" aria-labelledby="grades-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">02</span> CTC Grades</p>
+            <h2 id="grades-title" class="section-title">Every grade. <em>Every taste.</em></h2>
+          </div>
+          <p class="section-intro">CTC tea is graded by leaf size, which changes the taste, colour, and strength of the brew. We stock and export every grade &mdash; pick the one that fits your cup.</p>
+        </header>
+
+        <ul class="grades-grid" data-reveal>
+
+          <li class="grade">
+            <div class="grade-head">
+              <span class="grade-code">BP1</span>
+              <span class="grade-size">Broken Pekoe 1</span>
+            </div>
+            <h3 class="grade-name">Broken Pekoe 1</h3>
+            <p>Medium-grain broken leaf &mdash; the classic CTC grade that brews a bright, full-bodied cup. A strong body with a clean, brisk finish.</p>
+            <p class="grade-taste"><strong>Taste:</strong> Brisk, malty, bright amber liquor. Holds well with milk.</p>
+          </li>
+
+          <li class="grade">
+            <div class="grade-head">
+              <span class="grade-code">BD1</span>
+              <span class="grade-size">Broken Dust 1</span>
+            </div>
+            <h3 class="grade-name">Broken Dust 1</h3>
+            <p>Finer broken leaf &mdash; brews fast and strong. Higher caffeine, deeper colour, and a punchy cup that stands up to milk and sugar.</p>
+            <p class="grade-taste"><strong>Taste:</strong> Bold, intense, quick-brewing. Deep reddish-copper colour.</p>
+          </li>
+
+          <li class="grade">
+            <div class="grade-head">
+              <span class="grade-code">PF1</span>
+              <span class="grade-size">Pekoe Fannings 1</span>
+            </div>
+            <h3 class="grade-name">Pekoe Fannings 1</h3>
+            <p>Small particle size &mdash; the workhorse grade for tea bags and everyday black tea. Strong, consistent, and reliable.</p>
+            <p class="grade-taste"><strong>Taste:</strong> Strong, bright, quick extraction. Ideal for milk tea.</p>
+          </li>
+
+          <li class="grade">
+            <div class="grade-head">
+              <span class="grade-code">PD1</span>
+              <span class="grade-size">Pekoe Dust 1</span>
+            </div>
+            <h3 class="grade-name">Pekoe Dust 1</h3>
+            <p>Very fine grain &mdash; releases colour and flavour almost instantly. A favourite base for chai and masala blends.</p>
+            <p class="grade-taste"><strong>Taste:</strong> Brisk, deep colour, strong base. Pairs well with spices.</p>
+          </li>
+
+          <li class="grade">
+            <div class="grade-head">
+              <span class="grade-code">PD</span>
+              <span class="grade-size">Pekoe Dust</span>
+            </div>
+            <h3 class="grade-name">Pekoe Dust</h3>
+            <p>Fine grain, strong flavour, good colour release. A reliable daily-drinker grade that brews consistently every time.</p>
+            <p class="grade-taste"><strong>Taste:</strong> Strong, rich, with a good colour. Balanced finish.</p>
+          </li>
+
+          <li class="grade">
+            <div class="grade-head">
+              <span class="grade-code">FNGS</span>
+              <span class="grade-size">Fannings</span>
+            </div>
+            <h3 class="grade-name">Fannings</h3>
+            <p>Medium-strength fannings with good colour. A smooth, mellow cup &mdash; gentler than the dust grades but still a proper CTC.</p>
+            <p class="grade-taste"><strong>Taste:</strong> Smooth, medium strength, mellow finish. Easy drinking.</p>
+          </li>
+
+          <li class="grade">
+            <div class="grade-head">
+              <span class="grade-code">D1</span>
+              <span class="grade-size">Dust 1</span>
+            </div>
+            <h3 class="grade-name">Dust 1</h3>
+            <p>The finest grade we stock &mdash; strongest brew, deepest colour, highest caffeine. A cup that means business.</p>
+            <p class="grade-taste"><strong>Taste:</strong> Very strong, deep colour, high caffeine. Best with milk.</p>
+          </li>
+
+          <li class="grade">
+            <div class="grade-head">
+              <span class="grade-code">BM</span>
+              <span class="grade-size">Broken Mixed</span>
+            </div>
+            <h3 class="grade-name">Broken Mixed</h3>
+            <p>A blend of broken grades &mdash; balanced strength and colour. A versatile all-rounder that suits most tea bags and blends.</p>
+            <p class="grade-taste"><strong>Taste:</strong> Balanced, medium-strong, even colour. Good everyday cup.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ BLENDS & LAB ============ -->
+    <section class="section about" id="blends" aria-labelledby="blends-title">
+      <div class="container about-grid about-grid--flip">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1563822249548-9a72b6353cd1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Loose leaf tea blends ready for brewing">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Custom</span>
+            <span class="plate-number">Lab</span>
+            <span class="plate-label">Your blend</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Blends &amp; Our Lab</p>
+          <h2 id="blends-title" class="section-title">Blends are available. <em>We have a lab.</em></h2>
+          <p class="lead">We can make any blend you need &mdash; just place your order and we will make it.</p>
+          <p>We do not just sell graded CTC tea. We have a lab that can create a blend to your exact specification &mdash; whether that is a proprietary house blend, a masala chai base, an Earl Grey cut, or a tea-bag blend balanced for your machine and your water.</p>
+          <p>Tell us what you want and we will formulate it. We can match an existing profile, improve on it, or build something new from scratch &mdash; and we will send you samples so you can approve the blend before you commit to a full order.</p>
+
+          <ul class="blend-list">
+            <li><strong>House blends</strong> &mdash; your proprietary recipe, made to your spec</li>
+            <li><strong>Tea bag blends</strong> &mdash; balanced for your bagging machine</li>
+            <li><strong>Masala chai base</strong> &mdash; spiced blends for chai programmes</li>
+            <li><strong>Earl Grey &amp; flavoured blends</strong> &mdash; bergamot, citrus, floral</li>
+            <li><strong>Retail blends</strong> &mdash; consistent from batch to batch for shelf stability</li>
+            <li><strong>HoReCa blends</strong> &mdash; balanced for cafe and hotel use</li>
+          </ul>
+
+          <p style="margin-top: 1.5rem;">We can match a blend, improve a blend, or design one from scratch. Our lab will do the rest &mdash; and you get to taste the result before you order.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SAMPLES ============ -->
+    <section class="section divisions" id="samples" aria-labelledby="samples-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1697206426421-c994c55352f7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Tea sample packets ready to ship">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Samples</span>
+            <span class="plate-number">Free</span>
+            <span class="plate-label">You pay shipping</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Samples</p>
+          <h2 id="samples-title" class="section-title">Try before you buy. <em>Samples are free.</em></h2>
+          <p class="lead">We want you to taste the tea before you commit to a shipment. So we send free samples &mdash; you only pay for the shipping.</p>
+          <p>Samples are available for every grade we stock, and for any custom blend we have made for you. We will pack and dispatch them within a day or two of your request &mdash; and you can taste the real product before you place a full order.</p>
+          <p>The sample itself is <strong>free</strong>. The ordering company pays for their own shipping &mdash; you can use DHL, UPS, or FedEx, or your own courier account.</p>
+
+          <div class="samples-box">
+            <p><strong>The sample is free.</strong> The ordering company pays for their own shipping.</p>
+            <p>Choose whichever courier you prefer &mdash; we will pack the sample and hand it over to your chosen carrier:</p>
+            <ul class="courier-list" aria-label="Couriers we work with">
+              <li>DHL</li>
+              <li>UPS</li>
+              <li>FedEx</li>
+              <li>Your own account</li>
+            </ul>
+          </div>
+
+          <div class="about-contact" style="margin-top: 1.5rem;">
+            <p class="about-contact-label">Request a sample</p>
+            <a href="#contact">Send an enquiry</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FARMS TO STORES ============ -->
+    <section class="section about" id="farms" aria-labelledby="farms-title">
+      <div class="container about-grid about-grid--flip">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1765809330985-a59b80931d12?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Tea moving from farms to stores">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Farm to store</span>
+            <span class="plate-number">Direct</span>
+            <span class="plate-label">No middlemen</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Farm to Store</p>
+          <h2 id="farms-title" class="section-title">From our farms to <em>your stores</em>.</h2>
+          <p class="lead">We buy direct from Kenyan farmers, prepare the tea in our warehouse, and ship it directly to your store, your warehouse, or your bagging facility.</p>
+          <p>There is no layer of brokers between the farm and your shelf. That means fresher tea, better prices, and full traceability from the moment the leaf is picked to the moment your customer opens the box.</p>
+          <p>Our warehouse in Mombasa is set up for export &mdash; we grade, blend, pack, palletise, and ship. Whether you are a national distributor, a supermarket chain, a tea bagger, or a single tea shop, we can deliver the tea to your door in the condition you need.</p>
+
+          <ul class="pillars" aria-label="From farm to store">
+            <li>Farm direct</li>
+            <li>Mombasa hub</li>
+            <li>Full traceability</li>
+            <li>Export ready</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CUSTOM ORDERS ============ -->
+    <section class="section divisions" id="custom" aria-labelledby="custom-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> Custom Orders</p>
+          <h2 id="custom-title" class="section-title">Tons or 100 kilos. <em>Any size order.</em></h2>
+          <p class="section-intro">We can make custom orders and do the exporting &mdash; whether it is tons or just 100 kilos. We are able to help major businesses and small tea stores &mdash; no matter which type of tea business you are in, we have a cup ready for you.</p>
+        </header>
+
+        <div class="quantity-badges" data-reveal>
+
+          <div class="quantity-badge">
+            <span class="quantity-badge-label">Small orders</span>
+            <div class="quantity-badge-value">100 kg</div>
+            <p>Perfect for a small tea store, a cafe, a first import, or a test run. We pack it, document it, and ship it &mdash; same process as the big orders.</p>
+          </div>
+
+          <div class="quantity-badge">
+            <span class="quantity-badge-label">Bulk orders</span>
+            <div class="quantity-badge-value">Tons</div>
+            <p>Container loads for distributors, supermarket chains, tea baggers, and national wholesalers. We can ship full or partial containers from Mombasa.</p>
+          </div>
+
+          <div class="quantity-badge">
+            <span class="quantity-badge-label">Custom blend</span>
+            <div class="quantity-badge-value">Lab</div>
+            <p>Tell us the flavour profile you need and we will make it. Samples first, then full production. Your recipe stays yours.</p>
+          </div>
+
+        </div>
+
+        <div class="pull-quote" data-reveal>
+          "No matter which type of tea business you're in, we have a cup ready for you."
+          <span>AM FMCG &amp; Commodities &middot; Kenyan Tea Export</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to import Kenyan tea?</h2>
+          <p>Tell us the grade, the quantity, and the destination &mdash; we will come back with availability, pricing, and shipping from Mombasa.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Export Enquiry</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> Export Enquiry</p>
+          <h2 id="contact-title" class="section-title">Let's Talk Tea Export.</h2>
+          <p class="lead">Send us the grade, the quantity, the packaging, and the destination &mdash; and we will come back with availability, pricing, and a plan for getting your order from Mombasa to your door.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Grade</dt>
+              <dd>Select the relevant grade or tea type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM FMCG Tea Website">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Grade / Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="CTC BP1 — Broken Pekoe 1">CTC BP1 — Broken Pekoe 1</option>
+                  <option value="CTC BD1 — Broken Dust 1">CTC BD1 — Broken Dust 1</option>
+                  <option value="CTC PF1 — Pekoe Fannings 1">CTC PF1 — Pekoe Fannings 1</option>
+                  <option value="CTC PD1 — Pekoe Dust 1">CTC PD1 — Pekoe Dust 1</option>
+                  <option value="CTC PD — Pekoe Dust">CTC PD — Pekoe Dust</option>
+                  <option value="CTC FNGS — Fannings">CTC FNGS — Fannings</option>
+                  <option value="CTC D1 — Dust 1">CTC D1 — Dust 1</option>
+                  <option value="CTC BM — Broken Mixed">CTC BM — Broken Mixed</option>
+                  <option value="Custom Blend">Custom Blend</option>
+                  <option value="Request a Sample">Request a Sample</option>
+                  <option value="General Tea Enquiry">General Tea Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Enquiry Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us the grade, quantity, packaging and destination" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM FMCG &amp; Commodities tea team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM FMCG & Commodities — home">
+            <img class="brand-mark" src="/fmcg-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM FMCG</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM FMCG &amp; Commodities exports Kenyan tea, seafood, fresh produce, grains and nuts &mdash; directly from farmers and fishermen, shipped by the ton from our Mombasa hub. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Tea</h3>
+          <ul>
+            <li><a href="#about">About Our Tea</a></li>
+            <li><a href="#grades">CTC Grades</a></li>
+            <li><a href="#blends">Blends &amp; Lab</a></li>
+            <li><a href="#samples">Samples</a></li>
+            <li><a href="#farms">Farm to Store</a></li>
+            <li><a href="#custom">Custom Orders</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">FMCG Products</h3>
+          <ul>
+            <li><a href="/">FMCG Home</a></li>
+            <li><a href="/#products">All Products</a></li>
+            <li><a href="/tea">Tea</a></li>
+            <li><a href="/seafood">Seafood</a></li>
+            <li><a href="/#process">Our Process</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2025</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
