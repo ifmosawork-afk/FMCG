@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kenya Grains, Nuts, Pulses &amp; Spices Export | AM International Group</title>
+  <meta name="description" content="Kenyan grains, nuts, pulses and spices — maize, rice, beans, green grams, macadamia, cashew, sesame, black pepper, cardamom and more. Natural farming, no harsh chemicals. Export worldwide from Mombasa.">
+  <link rel="canonical" href="https://fmcg.am-internationalgroup.com/grains-nuts-pulses-spices">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM FMCG &amp; Commodities">
+  <meta property="og:title" content="Kenya Grains, Nuts, Pulses &amp; Spices Export">
+  <meta property="og:description" content="Sourced directly from Kenyan farmers — natural, no harsh chemicals. Walk in to see the production before purchase.">
+  <meta property="og:url" content="https://fmcg.am-internationalgroup.com/grains-nuts-pulses-spices">
+  <meta property="og:image" content="https://fmcg.am-internationalgroup.com/fmcg-logo.webp">
+  <meta property="og:image:alt" content="AM FMCG &amp; Commodities logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kenya Grains, Nuts, Pulses &amp; Spices Export">
+  <meta name="twitter:description" content="Sourced directly from Kenyan farmers — natural, no harsh chemicals. Walk in to see the production.">
+  <meta name="twitter:image" content="https://fmcg.am-internationalgroup.com/fmcg-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/fmcg-logo.webp">
+  <link rel="apple-touch-icon" href="/fmcg-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* Flip grid for alternating sections */
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Produce categories grid — text blocks */
+    .produce-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .produce-category {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      transition: background-color 0.4s var(--ease);
+    }
+    .produce-category:hover { background: var(--graphite-2); }
+
+    .category-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .category-name {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      line-height: 1.1;
+      color: var(--silver-light);
+      margin: 0;
+    }
+    .category-count {
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    .produce-items {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.55rem 1.4rem;
+    }
+    .produce-items li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+    .produce-items li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.65em;
+      width: 5px;
+      height: 5px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+
+    /* Natural / no-chemicals list */
+    .natural-list {
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.6rem;
+    }
+    .natural-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .natural-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .natural-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Walk-in highlight box */
+    .walkin-box {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .walkin-box > p { margin: 0 0 0.9rem; }
+    .walkin-box > p:last-child { margin-bottom: 0; }
+    .walkin-box strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Shipping steps */
+    .shipping-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: ship;
+    }
+    .shipping-list li {
+      position: relative;
+      padding: 1.4rem 1.6rem 1.4rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: ship;
+      transition: background-color 0.4s var(--ease);
+    }
+    .shipping-list li:hover { background: var(--graphite-2); }
+    .shipping-list li::before {
+      content: counter(ship, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.35rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .shipping-list strong {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin-bottom: 0.35rem;
+    }
+    .shipping-list span {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Destination pills */
+    .destinations {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 1.8rem 0 0;
+      padding: 0;
+    }
+    .destinations li {
+      background: var(--graphite);
+      padding: 1.4rem 1rem;
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      color: var(--silver-light);
+    }
+
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+    }
+    @media (max-width: 720px) {
+      .produce-grid { grid-template-columns: 1fr; }
+      .produce-items { grid-template-columns: 1fr; }
+      .destinations { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1610760722225-7cd1135ca2da?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Kenya Grains, Nuts, Pulses & Spices Export",
+    "serviceType": "Grains, Nuts, Pulses & Spices Export",
+    "url": "https://fmcg.am-internationalgroup.com/grains-nuts-pulses-spices",
+    "description": "Kenyan grains, nuts, pulses and spices — sourced directly from farmers. Natural farming, no harsh chemicals. Export worldwide from Mombasa.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM FMCG & Commodities",
+      "url": "https://fmcg.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": "Worldwide",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "eligibleRegion": "Worldwide"
+    }
+  }
+  </script>
+</head>
+<body class="has-hero fmcg-page grains-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM FMCG & Commodities — home">
+        <img class="brand-mark" src="/fmcg-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM FMCG</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">FMCG Home</a></li>
+          <li><a class="nav-link is-active" href="/grains-nuts-pulses-spices" aria-current="page">Grains &amp; Spices</a></li>
+          <li><a class="nav-link" href="/#products">All Products</a></li>
+          <li><a class="nav-link" href="/#process">Process</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Export Enquiry</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1610760722225-7cd1135ca2da?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM FMCG &amp; Commodities &middot; Kenyan Grains, Nuts, Pulses &amp; Spices</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Grains, Nuts, Pulses</span>
+            <span class="line line-accent">&amp; Spices</span>
+            <span class="line">from Kenya — Export Worldwide.</span>
+          </h1>
+          <p class="hero-lead">Kenya is full of grains, rice, beans, nuts, pulses and spices &mdash; and we source all of it directly from the farmers who grow it. Natural farming, no harsh chemicals, exported worldwide from our Mombasa hub.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Export Enquiry</a>
+            <a class="btn btn-outline" href="#produce">What We Supply</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/fmcg-logo.webp" width="720" height="851" alt="AM FMCG & Commodities logo">
+          </div>
+          <figcaption>Natural &middot; Farm Direct &middot; Export</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Maize</span><span>Rice</span><span>Beans</span><span>Green Grams</span><span>Macadamia</span><span>Cashew</span><span>Groundnuts</span><span>Sesame</span><span>Black Pepper</span><span>Cardamom</span><span>Cinnamon</span><span>Turmeric</span><span>Ginger</span><span>Natural</span><span>No Chemicals</span><span>Worldwide</span>
+        <span>Maize</span><span>Rice</span><span>Beans</span><span>Green Grams</span><span>Macadamia</span><span>Cashew</span><span>Groundnuts</span><span>Sesame</span><span>Black Pepper</span><span>Cardamom</span><span>Cinnamon</span><span>Turmeric</span><span>Ginger</span><span>Natural</span><span>No Chemicals</span><span>Worldwide</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://plus.unsplash.com/premium_photo-1726750862897-4b75116bca34?q=80&w=1167&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Kenyan grains, nuts and pulses ready for export">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Direct</span>
+            <span class="plate-number">Farms</span>
+            <span class="plate-label">Across Kenya</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About Our Grains &amp; Spices</p>
+          <h2 id="about-title" class="section-title">Kenya is full of <em>grains, rice, beans</em> and more.</h2>
+          <p class="lead">We source grains, nuts, pulses and spices directly from Kenyan farmers &mdash; natural, no harsh chemicals, and traceable back to the farm.</p>
+          <p>Kenya's highlands grow some of the best maize, wheat, and beans in East Africa. The coast produces rice, coconuts, and spices. The Rift Valley grows pulses and oilseeds. And the length of the country &mdash; from the tea highlands to the northern drylands &mdash; produces crops that the rest of the world wants.</p>
+          <p>We buy directly from the farmers who grow these crops, handle the cleaning, sorting, and packing in our own facilities, and ship them from Mombasa to buyers around the world. No brokers, no unknown origin, no guessing what is in the bag.</p>
+
+          <ul class="pillars" aria-label="What we source">
+            <li>Grains</li>
+            <li>Pulses</li>
+            <li>Nuts</li>
+            <li>Spices</li>
+            <li>Farm direct</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the grains team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE SUPPLY ============ -->
+    <section class="section divisions" id="produce" aria-labelledby="produce-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">02</span> What We Supply</p>
+            <h2 id="produce-title" class="section-title">Everything Kenya <em>grows</em>.</h2>
+          </div>
+          <p class="section-intro">Grains and cereals, pulses and legumes, nuts and oilseeds, spices and aromatics &mdash; if it grows in Kenya, we can source it, clean it, and export it.</p>
+        </header>
+
+        <ul class="produce-grid" data-reveal>
+
+          <li class="produce-category">
+            <div class="category-head">
+              <h3 class="category-name">Grains &amp; Cereals</h3>
+              <span class="category-count">Export Grade</span>
+            </div>
+            <ul class="produce-items">
+              <li>Maize (White, Yellow)</li>
+              <li>Rice (Pishori, Basmati, Sindano)</li>
+              <li>Wheat</li>
+              <li>Sorghum</li>
+              <li>Millet (Finger, Pearl)</li>
+              <li>Barley</li>
+              <li>Teff</li>
+              <li>Oats</li>
+            </ul>
+          </li>
+
+          <li class="produce-category">
+            <div class="category-head">
+              <h3 class="category-name">Pulses &amp; Legumes</h3>
+              <span class="category-count">Export Grade</span>
+            </div>
+            <ul class="produce-items">
+              <li>Beans (Rosecoco, Mwitemania, Yellow, Black)</li>
+              <li>Green Grams (Ndengu)</li>
+              <li>Cowpeas</li>
+              <li>Pigeon Peas</li>
+              <li>Chickpeas</li>
+              <li>Lentils</li>
+              <li>Black-eyed Peas</li>
+              <li>Dolichos (Njahi)</li>
+              <li>Bambara Nuts</li>
+              <li>Soya Beans</li>
+            </ul>
+          </li>
+
+          <li class="produce-category">
+            <div class="category-head">
+              <h3 class="category-name">Nuts &amp; Oil Seeds</h3>
+              <span class="category-count">Export Grade</span>
+            </div>
+            <ul class="produce-items">
+              <li>Macadamia Nuts</li>
+              <li>Cashew Nuts</li>
+              <li>Groundnuts (Red, White)</li>
+              <li>Sesame Seeds</li>
+              <li>Sunflower Seeds</li>
+              <li>Pumpkin Seeds</li>
+              <li>Coconut</li>
+              <li>Cotton Seeds</li>
+            </ul>
+          </li>
+
+          <li class="produce-category">
+            <div class="category-head">
+              <h3 class="category-name">Spices &amp; Aromatics</h3>
+              <span class="category-count">Export Grade</span>
+            </div>
+            <ul class="produce-items">
+              <li>Black Pepper</li>
+              <li>Cardamom</li>
+              <li>Cinnamon</li>
+              <li>Cloves</li>
+              <li>Turmeric</li>
+              <li>Ginger</li>
+              <li>Garlic</li>
+              <li>Coriander Seeds</li>
+              <li>Cumin</li>
+              <li>Fenugreek</li>
+              <li>Mustard Seeds</li>
+              <li>Paprika</li>
+              <li>Chilli (Dried)</li>
+              <li>Vanilla</li>
+              <li>Nutmeg</li>
+            </ul>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ NATURAL / NO CHEMICALS ============ -->
+    <section class="section about" id="natural" aria-labelledby="natural-title">
+      <div class="container about-grid about-grid--flip">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1786301326154-3e040dc8db60?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Natural grains and spices with no harsh chemicals">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Natural</span>
+            <span class="plate-number">0%</span>
+            <span class="plate-label">Harsh chemicals</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Natural &amp; Clean</p>
+          <h2 id="natural-title" class="section-title">We do not use <em>harsh chemicals</em>. Everything is natural.</h2>
+          <p class="lead">Every grain, nut, pulse and spice we export is grown, harvested, cleaned, and packed the natural way &mdash; without harsh chemicals, artificial pesticides, or post-harvest chemical treatments.</p>
+          <p>We know that buyers increasingly care about what is in their food &mdash; and rightly so. That is why we work with farmers who grow naturally, why we clean and sort by hand and machine rather than by chemical wash, and why we do not use fumigants or artificial ripening agents on anything we ship.</p>
+
+          <ul class="natural-list">
+            <li><strong>No harsh chemicals</strong> &mdash; nothing sprayed on the crop during growing, harvesting, or storage</li>
+            <li><strong>No artificial pesticides</strong> &mdash; farmers use natural methods and integrated pest management</li>
+            <li><strong>No chemical fumigants</strong> &mdash; we clean and store naturally, without methyl bromide or similar treatments</li>
+            <li><strong>No artificial ripening</strong> &mdash; crops ripen in the field, not in a chemical bath</li>
+            <li><strong>No post-harvest chemical wash</strong> &mdash; cleaning is by dry-sorting, winnowing, and mechanical methods</li>
+            <li><strong>Hand-sorted</strong> &mdash; every batch is checked and sorted by hand before packing</li>
+            <li><strong>Sun-dried where needed</strong> &mdash; grains and spices are sun-dried naturally, not chemically dried</li>
+            <li><strong>Traceable to the farm</strong> &mdash; every batch is traceable back to the farm and the farmer who grew it</li>
+          </ul>
+
+          <div class="walkin-box">
+            <p><strong>Walk in and see it for yourself.</strong> We welcome buyers to visit our production and packing facilities before purchase &mdash; see the cleaning, sorting, and packing in person, meet the team, and see exactly how your order is prepared.</p>
+            <p>There is no better way to trust a supply chain than to see it with your own eyes. If you want to visit, we will arrange it. Contact us and we will make it happen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHIPPING ============ -->
+    <section class="section divisions" id="shipping" aria-labelledby="shipping-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Shipping &amp; Delivery</p>
+          <h2 id="shipping-title" class="section-title">From our farms <em>to your business</em>.</h2>
+          <p class="section-intro">We are able to ship anywhere in the world &mdash; from our farms to your stores, your warehouse, and your business sorting centres. Full containers, pallets, or bulk bags &mdash; whatever your business needs.</p>
+        </header>
+
+        <div class="about-grid about-grid--flip">
+          <div class="about-media" data-reveal>
+            <div class="about-image">
+              <img src="https://images.unsplash.com/photo-1643430603795-b1c753fdbdcb?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                   width="760" height="951" loading="lazy" decoding="async"
+                   alt="Warehouse workers preparing grain and spice shipments for export">
+            </div>
+            <div class="about-plate" aria-hidden="true">
+              <span class="plate-label">Worldwide</span>
+              <span class="plate-number">24/7</span>
+              <span class="plate-label">Farm to sorting centre</span>
+            </div>
+          </div>
+
+          <div class="about-copy" data-reveal>
+            <p class="eyebrow"><span class="eyebrow-index">05</span> How We Ship</p>
+            <h2 id="shipping-title-2" class="section-title">Anywhere. Any volume.</h2>
+            <p class="lead">We ship worldwide from our Mombasa hub &mdash; to your stores, your warehouse, or your business sorting centres. Whether it is a single pallet or a full container, we handle the whole journey.</p>
+            <p>Here is how the process works, from our farms to your door:</p>
+          </div>
+        </div>
+
+        <ol class="shipping-list" data-reveal style="margin-top: 2.5rem;">
+          <li>
+            <strong>Sourced directly from farms</strong>
+            <span>We buy directly from farmers across Kenya, at the farm gate &mdash; traceable, transparent, and priced fairly for the grower.</span>
+          </li>
+          <li>
+            <strong>Cleaned, sorted, and packed naturally</strong>
+            <span>Every batch is dry-sorted, hand-sorted, and packed in our facilities &mdash; no harsh chemicals, no chemical fumigation.</span>
+          </li>
+          <li>
+            <strong>Quality checks and grading</strong>
+            <span>Moisture, foreign matter, broken content, colour, and smell &mdash; every batch is checked and graded before it leaves the facility.</span>
+          </li>
+          <li>
+            <strong>Documentation &amp; certification</strong>
+            <span>Phytosanitary certificates, certificates of origin, quality certificates, and export documentation prepared and verified before departure.</span>
+          </li>
+          <li>
+            <strong>Packed for the journey</strong>
+            <span>Bulk bags, jumbo bags, PP bags, cartons, or tamper-evident packing &mdash; whatever suits your business and your destination.</span>
+          </li>
+          <li>
+            <strong>Shipped from Mombasa</strong>
+            <span>We ship by sea or air from Mombasa &mdash; full containers, LCL, or consolidated shipments. Direct routing to your port.</span>
+          </li>
+          <li>
+            <strong>Delivered to your stores or sorting centres</strong>
+            <span>From the port to your warehouse, your stores, or your business sorting centres &mdash; we coordinate the whole journey.</span>
+          </li>
+          <li>
+            <strong>Tracked at every stage</strong>
+            <span>You know where your cargo is at every stage &mdash; from the farm to the port to your door. Real-time updates throughout.</span>
+          </li>
+        </ol>
+
+        <ul class="destinations" data-reveal>
+          <li>Asia</li>
+          <li>Europe</li>
+          <li>America</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to import Kenyan grains &amp; spices?</h2>
+          <p>Tell us the product, the quantity, and the destination &mdash; we will come back with availability, pricing, and shipping from Mombasa.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Export Enquiry</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> Export Enquiry</p>
+          <h2 id="contact-title" class="section-title">Let's Talk Grains &amp; Spices.</h2>
+          <p class="lead">Send us the product, the quantity, the packaging, and the destination &mdash; and we will come back with availability, pricing, and a plan for getting your order from Mombasa to your door.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Product</dt>
+              <dd>Select the relevant product type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM FMCG Grains &amp; Spices Website">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Product / Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Grains &amp; Cereals">Grains &amp; Cereals</option>
+                  <option value="Pulses &amp; Legumes">Pulses &amp; Legumes</option>
+                  <option value="Nuts &amp; Oil Seeds">Nuts &amp; Oil Seeds</option>
+                  <option value="Spices &amp; Aromatics">Spices &amp; Aromatics</option>
+                  <option value="Maize">Maize</option>
+                  <option value="Rice">Rice</option>
+                  <option value="Beans">Beans</option>
+                  <option value="Green Grams (Ndengu)">Green Grams (Ndengu)</option>
+                  <option value="Macadamia">Macadamia</option>
+                  <option value="Cashew">Cashew</option>
+                  <option value="Sesame Seeds">Sesame Seeds</option>
+                  <option value="Black Pepper">Black Pepper</option>
+                  <option value="Cardamom">Cardamom</option>
+                  <option value="Mixed Order">Mixed Order</option>
+                  <option value="Farm Visit">Farm Visit</option>
+                  <option value="Facility Visit">Facility Visit</option>
+                  <option value="General Enquiry">General Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Enquiry Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us the product, quantity, packaging and destination" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM FMCG &amp; Commodities grains &amp; spices team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM FMCG & Commodities — home">
+            <img class="brand-mark" src="/fmcg-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM FMCG</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM FMCG &amp; Commodities exports Kenyan tea, seafood, fresh produce, grains and nuts &mdash; directly from farmers and fishermen, shipped by the ton from our Mombasa hub. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Grains &amp; Spices</h3>
+          <ul>
+            <li><a href="#about">About Our Grains</a></li>
+            <li><a href="#produce">What We Supply</a></li>
+            <li><a href="#natural">Natural &amp; Clean</a></li>
+            <li><a href="#shipping">Shipping &amp; Delivery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">FMCG Products</h3>
+          <ul>
+            <li><a href="/">FMCG Home</a></li>
+            <li><a href="/#products">All Products</a></li>
+            <li><a href="/tea">Tea</a></li>
+            <li><a href="/seafood">Seafood</a></li>
+            <li><a href="/fresh-produce">Fresh Produce</a></li>
+            <li><a href="/grains-nuts-pulses-spices">Grains, Nuts, Pulses &amp; Spices</a></li>
+            <li><a href="/#process">Our Process</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2025</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
